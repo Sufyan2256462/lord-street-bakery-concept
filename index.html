@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lord Street Bakery, Southport — Concept Website Demo</title>
+<meta name="description" content="Independent concept demo for Lord Street Bakery, 657 Lord Street, Southport: pies, cream cakes, traybakes, iced buns and sandwiches, Tue–Sat 9am–2pm. Demo pre-order basket.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%238a4b1f'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23faf3e7' font-family='Georgia'>L</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Lord Street <span>Bakery</span></a>
+  <nav aria-label="Main">
+    <a href="#counter">The Counter</a><a href="#story">Our Story</a><a href="#find">Find Us</a><a href="#faq">FAQ</a>
+  </nav>
+  <button class="basket-btn" id="openBasket" aria-label="Open demo basket">Basket <span id="basketCount">0</span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">657 Lord Street · Southport · Opened 10 November 2026</p>
+    <h1>From pints to pies:<br>Southport's new<br>morning bakery.</h1>
+    <p class="lede">Pies, cream cakes, traybakes, iced buns and sandwiches, made for the morning rush. We bake a short day and we often sell out — so this concept shows how pre-ordering for collection could save your favourites.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#counter">See today's counter</a>
+      <a class="btn ghost" href="#find">Where are we?</a>
+    </div>
+    <ul class="hero-facts">
+      <li><strong>Tue–Sat</strong> 9am–2pm</li>
+      <li><strong>Closed</strong> Sun &amp; Mon</li>
+      <li><strong>Find us</strong> fire-station end of Lord Street</li>
+    </ul>
+  </div>
+  <figure class="hero-img">
+    <img src="assets/hero.jpg" alt="AI-generated concept image of a British bakery counter with pies, cakes and iced buns">
+    <figcaption>AI-generated concept imagery — not the bakery's actual counter or products.</figcaption>
+  </figure>
+</section>
+
+<section id="counter" class="section">
+  <div class="section-head">
+    <h2>The counter</h2>
+    <p>Demo menu based on the ranges reported since opening. Prices shown are <strong>demo prices</strong> within the reported £2.50–£3.50 cake range — not a live price list. Basket and checkout are demo-only; nothing is ordered or paid for.</p>
+  </div>
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Search pies, cakes, buns…" aria-label="Search the demo menu">
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="Pies">Pies</button>
+      <button data-filter="Cakes">Cakes</button>
+      <button data-filter="Buns &amp; Sandwiches">Buns &amp; Sandwiches</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No bakes match that search in this demo.</p>
+</section>
+
+<section class="wide">
+  <img src="assets/cakes.jpg" alt="AI-generated concept image of cream cakes, custard slices and traybakes">
+  <div class="wide-text">
+    <h2>Sell-outs are a good problem.<br>Missing out isn't.</h2>
+    <p>Since opening, the bakery has repeatedly sold out before the end of its short day, and plenty of people have asked where it actually is. A simple website fixes both: clear directions, today's hours up top, and a pre-order list so regulars can reserve before the counter empties.</p>
+  </div>
+</section>
+
+<section id="story" class="section story">
+  <div>
+    <h2>Our story</h2>
+    <p>Lord Street Bakery opened on <strong>10 November 2026</strong> at 657 Lord Street, in Southport's Northern Quarter, in the unit previously occupied by the Beer Inn and Inn Beer Shop.</p>
+    <p>It is owned and operated by <strong>Neil Walsh and Tom Hodgin</strong>, who spent nearly eight years running The Windmill pub on Seabank Road before swapping pints for pies. Almost everything is handmade in-store, with pies brought in from a local supplier.</p>
+    <p class="note">Facts above are from published local reporting (see README). This page is an independent concept demo.</p>
+  </div>
+  <figure>
+    <img src="assets/pies.jpg" alt="AI-generated concept image of golden meat and potato pies">
+    <figcaption>AI-generated concept imagery — not the bakery's actual products.</figcaption>
+  </figure>
+</section>
+
+<section id="find" class="section find">
+  <h2>Find us — the bit people keep asking</h2>
+  <div class="find-grid">
+    <div class="card">
+      <h3>Where</h3>
+      <p><strong>657 Lord Street, Southport PR9 0AW</strong><br>
+      Northern Quarter, at the fire-station end of Lord Street — right next to Lords Cafe Bar and the Great Himalayas, opposite Farmfoods.</p>
+    </div>
+    <div class="card">
+      <h3>When</h3>
+      <p><strong>Tuesday–Saturday, 9am–2pm</strong><br>Closed Sunday and Monday.<br><span class="note">Hours as reported December 2026 — check the bakery's social page before travelling; stock goes early.</span></p>
+    </div>
+    <div class="card">
+      <h3>Orders</h3>
+      <p>Phone orders were taken over Christmas on <strong>01704 617979</strong>. This concept adds an online pre-order basket for collection — try the demo above.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section preorder">
+  <h2>Pre-order enquiry (demo)</h2>
+  <p class="note">Demo form only — submitting does not send anything to the bakery.</p>
+  <form id="preorderForm">
+    <label>Your name <input required name="name" autocomplete="name"></label>
+    <label>Collection day
+      <select name="day" required>
+        <option value="">Choose a day</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option><option>Saturday</option>
+      </select>
+    </label>
+    <label>What would you like reserved? <textarea name="items" rows="3" placeholder="e.g. 2 meat &amp; potato pies, 4 iced buns" required></textarea></label>
+    <label>Allergies we should know about <input name="allergies" placeholder="Optional"></label>
+    <button class="btn primary" type="submit">Send demo enquiry</button>
+    <p id="formMsg" role="status"></p>
+  </form>
+</section>
+
+<section id="faq" class="section">
+  <h2>Questions</h2>
+  <details><summary>Where exactly is the bakery?</summary><p>657 Lord Street, Southport PR9 0AW — the fire-station end of Lord Street in the Northern Quarter, next to Lords Cafe Bar and the Great Himalayas, opposite Farmfoods.</p></details>
+  <details><summary>What are the opening hours?</summary><p>Tuesday to Saturday, 9am–2pm, closed Sunday and Monday (as reported in December 2026). It is a short bake day and items can sell out, so earlier is better.</p></details>
+  <details><summary>What do you sell?</summary><p>Reported ranges include pies (from a local supplier), cream cakes, traybakes such as millionaire's shortbread, iced buns, custard slices and sandwiches, with most cakes reported between £2.50 and £3.50.</p></details>
+  <details><summary>Is this the bakery's official website?</summary><p>No. This is an independent concept demo created to show what a website could look like. It is not affiliated with or endorsed by Lord Street Bakery, and no orders or payments are taken here.</p></details>
+</section>
+</main>
+
+<footer>
+  <p><strong>Lord Street Bakery — concept demo.</strong> 657 Lord Street, Southport PR9 0AW · Tue–Sat 9am–2pm</p>
+  <p>Independent concept demo — not affiliated with or endorsed by Lord Street Bakery. All imagery is AI-generated concept imagery, not the bakery's actual premises or products. Demo prices, basket, checkout and forms only.</p>
+  <p>Concept by Muhammad Sufyan · <a href="https://github.com/Sufyan2256462">GitHub</a> · <a href="https://sufyan-3d-portfolio.vercel.app">Portfolio</a></p>
+</footer>
+
+<aside class="drawer" id="drawer" aria-label="Demo basket" hidden>
+  <div class="drawer-head"><h2>Your demo basket</h2><button id="closeBasket" aria-label="Close basket">×</button></div>
+  <ul id="basketItems"></ul>
+  <p class="note">Demo only — no payment is taken and no order is sent.</p>
+  <p class="total">Demo total: <strong id="basketTotal">£0.00</strong></p>
+  <button class="btn primary" id="checkoutBtn">Demo checkout</button>
+  <p id="checkoutMsg" role="status"></p>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
